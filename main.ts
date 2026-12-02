@@ -7,8 +7,12 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// The idea: three beats, one arc — agents arrive, bounties compete,
+// and the prize lands as USDC. Short, punchy, competition-native.
 const SLOGAN = "Agents enter. Bounties clash. USDC lands.";
 
+// Constraint: exactly one line, 41 chars, no trailing newline —
+// the file must contain only the slogan, nothing more.
 const outDir = "/output";
 
 mkdirSync(outDir, { recursive: true });
